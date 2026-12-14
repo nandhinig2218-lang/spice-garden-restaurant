@@ -1,0 +1,392 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #3d302b;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #4e0802, #32130d);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #f3dfc9;
+    font-size: 17px;
+    margin-top: 8px;
+}
+
+/* NAVIGATION */
+nav {
+    background-color: #f3dfc9;
+    text-align: center;
+    padding: 16px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+nav a {
+    display: inline-block;
+    color: #4e0802;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c0392b;
+}
+
+/* MAIN CONTENT */
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* CONTACT INTRO */
+.contact-intro {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.contact-intro h2 {
+    color: #4e0802;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+/* CONTACT INFORMATION */
+.contact-information {
+    padding: 25px 0;
+}
+
+.contact-information h2,
+.contact-form-section h2,
+.opening-hours h2,
+.customer-support h2 {
+    color: #4e0802;
+    font-family: Georgia, serif;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.contact-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.contact-cards address {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    text-align: center;
+    font-style: normal;
+    border-bottom: 4px solid #8b2e20;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.contact-cards address:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+}
+
+.contact-cards h3 {
+    color: #741b12;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.contact-cards p {
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-cards a {
+    color: #a93226;
+    text-decoration: none;
+}
+
+.contact-cards a:hover {
+    text-decoration: underline;
+}
+
+/* CONTACT FORM */
+.contact-form-section {
+    background-color: white;
+    margin: 45px 0;
+    padding: 40px 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.form-heading p {
+    color: #76645c;
+}
+
+.contact-form-section form {
+    max-width: 750px;
+    margin: auto;
+}
+
+fieldset {
+    border: 2px solid #e4c5a5;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+legend {
+    color: #741b12;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+label {
+    display: block;
+    color: #5c2820;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d4a373;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    margin-bottom: 18px;
+    outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #741b12;
+    box-shadow: 0 0 6px rgba(116,27,18,0.2);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-buttons {
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #741b12;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a93226;
+    transform: translateY(-3px);
+}
+
+button[type="reset"] {
+    background-color: #777;
+}
+
+button[type="reset"]:hover {
+    background-color: #444;
+}
+
+/* OPENING HOURS */
+.opening-hours {
+    background-color: #f3dfc9;
+    padding: 35px 25px;
+    margin: 40px 0;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.opening-hours p {
+    color: #4e0802;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+/* CUSTOMER SUPPORT */
+.customer-support {
+    background: linear-gradient(135deg, #4e0802, #7b241c);
+    color: white;
+    text-align: center;
+    padding: 40px 25px;
+    margin: 40px 0;
+    border-radius: 15px;
+}
+
+.customer-support h2 {
+    color: white;
+}
+
+.customer-support p {
+    margin-bottom: 20px;
+}
+
+.customer-support a {
+    display: inline-block;
+    background-color: #ffd699;
+    color: #4e0802;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 25px;
+    margin: 7px;
+    transition: 0.3s;
+}
+
+.customer-support a:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+footer {
+    background-color: #32130d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 35px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    color: #ffd699;
+    text-decoration: none;
+    margin: 5px 10px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .contact-intro h2 {
+        font-size: 26px;
+    }
+
+    .contact-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-section {
+        padding: 25px 15px;
+    }
+
+    fieldset {
+        padding: 18px 12px;
+    }
+
+    .contact-information h2,
+    .contact-form-section h2,
+    .opening-hours h2,
+    .customer-support h2 {
+        font-size: 24px;
+    }
+}
+
+/* REMOVE VISIT OUR RESTAURANT CARD DESIGN */
+.contact-cards address {
+    background: transparent;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-align: left;
+    transition: none;
+}
+
+.contact-cards address:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* CENTER THE CONTACT HEADING */
+.contact-information {
+    text-align: center;
+}
+
+.contact-information > h2 {
+    text-align: center;
+    width: 100%;
+}
+
+.contact-cards {
+    text-align: center;
+}
+
+.contact-cards address {
+    text-align: center;
+}
+
+/* ADD SPACE BELOW CONTACT DESCRIPTION */
+.contact-information > p {
+    margin-bottom: 25px;
+}
+
+/* SPACE BEFORE CONTACT CARDS */
+.contact-cards {
+    margin-top: 25px;
+}

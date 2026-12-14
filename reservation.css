@@ -1,0 +1,522 @@
+
+/* ==============================
+   GENERAL STYLING
+================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #32130d;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ==============================
+   HEADER
+================================ */
+header {
+    background: linear-gradient(135deg, #741b12, #32130d);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.header-content h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 4px;
+    color: #ffd699;
+}
+
+.header-content p {
+    font-size: 16px;
+    margin-top: 8px;
+    color: #fff1df;
+}
+
+.header-content h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-top: 25px;
+    color: #ffd699;
+}
+
+/* ==============================
+   NAVIGATION
+================================ */
+nav {
+    background-color: #f3dfc9;
+    padding: 17px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+nav a {
+    display: inline-block;
+    color: #4e0802;
+    font-weight: bold;
+    margin: 5px 13px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bd4a22;
+}
+
+/* ==============================
+   MAIN CONTENT
+================================ */
+main {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+section {
+    margin: 40px 0;
+}
+
+section h2 {
+    color: #741b12;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 16px;
+}
+
+/* ==============================
+   INTRO SECTION
+================================ */
+.reservation-intro {
+    background: linear-gradient(135deg, #fff0df, #f3dfc9);
+    padding: 55px 30px;
+    text-align: center;
+    border-radius: 18px;
+    margin-top: 40px;
+}
+
+.reservation-intro h2 {
+    font-size: 36px;
+}
+
+.reservation-intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #684238;
+    font-size: 17px;
+}
+
+/* ==============================
+   BENEFITS SECTION
+================================ */
+.reservation-benefits {
+    text-align: center;
+}
+
+.benefits-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.benefits-container article {
+    background-color: white;
+    padding: 30px 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    border-bottom: 4px solid #c28b54;
+    transition: 0.3s;
+}
+
+.benefits-container article:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.12);
+}
+
+.benefits-container h3 {
+    color: #741b12;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.benefits-container p {
+    color: #68534a;
+    font-size: 15px;
+}
+
+/* ==============================
+   RESERVATION FORM SECTION
+================================ */
+.reservation-form-section {
+    background-color: white;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-heading p {
+    color: #80665c;
+}
+
+/* FORM */
+form {
+    max-width: 750px;
+    margin: auto;
+    text-align: left;
+}
+
+/* FIELDSET */
+fieldset {
+    border: 2px solid #ead0b4;
+    border-radius: 13px;
+    padding: 28px;
+    margin-bottom: 25px;
+    background-color: #fffaf5;
+}
+
+legend {
+    color: #741b12;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 0 12px;
+}
+
+/* LABELS */
+form > fieldset > label {
+    display: block;
+    color: #4e0802;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* INPUTS */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+input[type="number"],
+select,
+textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d8b99b;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #32130d;
+    margin-bottom: 12px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #741b12;
+    box-shadow: 0 0 7px rgba(116, 27, 18, 0.2);
+}
+
+/* OCCASION OPTIONS */
+.occasion-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 12px 0 20px;
+}
+
+.occasion-options label {
+    background-color: #f8eadb;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: #5c2820;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="radio"] {
+    accent-color: #741b12;
+    margin-right: 5px;
+}
+
+/* CHECKBOX AND TERMS */
+.terms {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    color: #5c2820;
+}
+
+input[type="checkbox"] {
+    accent-color: #741b12;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+/* TEXTAREA */
+textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* BUTTONS */
+.form-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.form-buttons button {
+    background-color: #741b12;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+.form-buttons button:hover {
+    background-color: #a83221;
+    transform: translateY(-3px);
+}
+
+.form-buttons button[type="reset"] {
+    background-color: #777;
+}
+
+.form-buttons button[type="reset"]:hover {
+    background-color: #444;
+}
+
+/* ==============================
+   RESERVATION INFORMATION
+================================ */
+.reservation-info {
+    text-align: center;
+}
+
+.info-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.info-container article {
+    background-color: #f3dfc9;
+    padding: 28px 20px;
+    border-radius: 14px;
+}
+
+.info-container h3 {
+    color: #741b12;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.info-container p {
+    color: #5c4035;
+    font-size: 15px;
+}
+
+.info-container a {
+    display: inline-block;
+    color: #741b12;
+    font-weight: bold;
+    margin-top: 12px;
+    text-decoration: underline;
+}
+
+/* ==============================
+   RESERVATION NOTE
+================================ */
+.reservation-note {
+    background: linear-gradient(135deg, #741b12, #32130d);
+    color: white;
+    text-align: center;
+    padding: 45px 25px;
+    border-radius: 18px;
+}
+
+.reservation-note h2 {
+    color: #ffd699;
+}
+
+.reservation-note p {
+    color: #fff1df;
+    margin-bottom: 22px;
+}
+
+.reservation-note a {
+    display: inline-block;
+    background-color: #ffd699;
+    color: #4e0802;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.reservation-note a:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* ==============================
+   FOOTER
+================================ */
+footer {
+    background-color: #32130d;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 45px;
+}
+
+footer h3 {
+    color: #ffd699;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 10px;
+}
+
+.footer-links {
+    margin: 18px 0;
+}
+
+.footer-links a {
+    color: #ffe5c2;
+    margin: 8px 12px;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffd699;
+    text-decoration: underline;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 768px) {
+
+    header {
+        padding: 35px 15px;
+    }
+
+    .header-content h1 {
+        font-size: 30px;
+    }
+
+    .header-content h2 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin: 6px 9px;
+        font-size: 14px;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .benefits-container,
+    .info-container {
+        grid-template-columns: 1fr;
+    }
+
+    .reservation-form-section {
+        padding: 25px 15px;
+    }
+
+    fieldset {
+        padding: 18px 13px;
+    }
+
+    .occasion-options {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .form-buttons button {
+        margin: 7px 3px;
+    }
+
+    .reservation-intro {
+        padding: 35px 18px;
+    }
+
+    .reservation-intro h2 {
+        font-size: 28px;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .header-content h1 {
+        font-size: 25px;
+        letter-spacing: 2px;
+    }
+
+    .header-content h2 {
+        font-size: 22px;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    .terms {
+        align-items: flex-start;
+    }
+
+    .form-buttons button {
+        width: 100%;
+        margin: 7px 0;
+    }
+}

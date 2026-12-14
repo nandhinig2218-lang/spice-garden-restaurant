@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Gallery - Spice Garden Restaurant</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>SPICE GARDEN RESTAURANT</h1>
+        <p>Delicious Food, Beautiful Moments</p>
+        <h2>OUR FOOD GALLERY</h2>
+        <p>A Visual Journey Through Our Delicious World</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+        <a href="order-success.html">My Orders</a>
+    </nav>
+
+    <main>
+
+        <!-- INTRODUCTION -->
+        <section class="gallery-intro">
+            <h2>Explore Our Gallery</h2>
+            <p>
+                Welcome to the Spice Garden food gallery!
+                Explore our mouth-watering dishes, beautiful restaurant
+                interiors and memorable dining experiences.
+                Every dish is prepared with passion and served with love.
+            </p>
+        </section>
+
+        
+        <section class="gallery-categories">
+            <h2>Discover Our Food Collection</h2>
+
+            <div class="category-container">
+                <button class="gallery-filter active" data-filter="all">All</button>
+                <button class="gallery-filter" data-filter="special">Special Dishes</button>
+                <button class="gallery-filter" data-filter="starters">Starters</button>
+                <button class="gallery-filter" data-filter="desserts">Desserts</button>
+                <button class="gallery-filter" data-filter="beverages">Beverages</button>
+                <button class="gallery-filter" data-filter="restaurant">Restaurant</button>
+            </div>
+        </section>
+
+
+        <!-- SPECIAL DISHES -->
+        <section class="gallery-section" data-gallery="special">
+            <h2>Our Special Dishes</h2>
+            <p class="section-description">Taste the signature flavours of Spice Garden.</p>
+
+            <div class="gallery-grid">
+
+                <figure>
+                    <img src="https://sinfullyspicy.com/wp-content/uploads/2026/03/1200-by-1200-images.jpg"
+                         alt="Traditional Chicken Biryani">
+                    <figcaption>
+                        <h3>Chicken Biryani</h3>
+                        <p>Traditional aromatic biryani</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=700"
+                         alt="Masala Dosa">
+                    <figcaption>
+                        <h3>Masala Dosa</h3>
+                        <p>Crispy South Indian special</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700"
+                         alt="Paneer Butter Masala">
+                    <figcaption>
+                        <h3>Paneer Butter Masala</h3>
+                        <p>Rich and creamy curry</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwmk6j0DnoeKDMr7aAV-e0Gp-zrpoqSRdsXppub8iHEg&s=10w=700"
+                         alt="Indian Chicken Curry">
+                    <figcaption>
+                        <h3>Chicken Curry</h3>
+                        <p>Authentic Indian flavours</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=700"
+                         alt="Fried Rice">
+                    <figcaption>
+                        <h3>Special Fried Rice</h3>
+                        <p>Freshly prepared rice speciality</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                         alt="Fresh Vegetable Salad">
+                    <figcaption>
+                        <h3>Fresh Garden Salad</h3>
+                        <p>Healthy and refreshing</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- STARTERS -->
+        <section class="gallery-section" data-gallery="starters">
+            <h2>Our Delicious Starters</h2>
+            <p class="section-description">Perfect bites to start your meal.</p>
+
+            <div class="gallery-grid">
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700"
+                         alt="Samosa">
+                    <figcaption>
+                        <h3>Vegetable Samosa</h3>
+                        <p>Crispy and flavourful snack</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=700"
+                         alt="Chicken Kebab">
+                    <figcaption>
+                        <h3>Chicken Kebab</h3>
+                        <p>Juicy and delicious starter</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWIp4b6g8cQZLM69o0lF7jYc4l-GpjdRDRvKTj40wHoQ&sw=700"
+                         alt="Indian Paneer Dish">
+                    <figcaption>
+                        <h3>Paneer Special</h3>
+                        <p>Fresh paneer preparation</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- DESSERTS -->
+        <section class="gallery-section" data-gallery="desserts">
+            <h2>Delicious Desserts</h2>
+            <p class="section-description">A sweet ending to a wonderful meal.</p>
+
+            <div class="gallery-grid">
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=700"
+                         alt="Ice Cream">
+                    <figcaption>
+                        <h3>Ice Cream</h3>
+                        <p>Cool and creamy dessert</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700"
+                         alt="Chocolate Brownie">
+                    <figcaption>
+                        <h3>Chocolate Brownie</h3>
+                        <p>Rich chocolate delight</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+                         alt="Chocolate Cake">
+                    <figcaption>
+                        <h3>Chocolate Cake</h3>
+                        <p>Soft and delicious cake</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- BEVERAGES -->
+        <section class="gallery-section" data-gallery="beverages">
+            <h2>Refreshing Beverages</h2>
+            <p class="section-description">Fresh drinks for every mood.</p>
+
+            <div class="gallery-grid">
+
+                <figure>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXpM6MDdHRfcoPO91U9qtg4WUAeAkcDpKPz-qB-f6KWg&sw=700"
+                         alt="Fresh Fruit Juice">
+                    <figcaption>
+                        <h3>Fresh Fruit Juice</h3>
+                        <p>Refreshing natural flavours</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700"
+                         alt="Cold Coffee">
+                    <figcaption>
+                        <h3>Cold Coffee</h3>
+                        <p>Chilled coffee speciality</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700"
+                         alt="Milkshake">
+                    <figcaption>
+                        <h3>Chocolate Milkshake</h3>
+                        <p>Thick and creamy drink</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- RESTAURANT INTERIOR -->
+        <section class="gallery-section" data-gallery="restaurant">
+            <h2>Our Restaurant Ambience</h2>
+            <p class="section-description">A comfortable place to enjoy great food and special moments.</p>
+
+            <div class="gallery-grid">
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900"
+                         alt="Restaurant Dining Interior">
+                    <figcaption>
+                        <h3>Beautiful Dining Area</h3>
+                        <p>Warm and welcoming atmosphere</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
+                         alt="Restaurant Table Setup">
+                    <figcaption>
+                        <h3>Elegant Table Setup</h3>
+                        <p>Perfect for family dining</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=900"
+                         alt="Restaurant Dining Experience">
+                    <figcaption>
+                        <h3>Dining Experience</h3>
+                        <p>Beautiful moments with loved ones</p>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="gallery-cta">
+            <h2>Hungry for Something Delicious?</h2>
+            <p>Explore our menu and discover your favourite dish today.</p>
+
+            <a href="menu.html">Explore Our Menu</a>
+            <a href="reservation.html">Book a Table</a>
+        </section>
+
+        <div id="lightbox" class="lightbox" hidden>
+            <button id="closeLightbox" class="lightbox-close">&times;</button>
+
+            <button id="prevImage" class="lightbox-nav">&#10094;</button>
+
+            <img id="lightboxImage" src="" alt="Selected Food Image">
+
+            <button id="nextImage" class="lightbox-nav">&#10095;</button>
+
+            <p id="lightboxCaption"></p>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>SPICE GARDEN RESTAURANT</h3>
+        <p>Fresh Food | Great Taste | Best Service</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p>&copy; 2026 Spice Garden Restaurant. All Rights Reserved.</p>
+    </footer>
+<script src="gallery.js"></script>
+</body>
+</html>

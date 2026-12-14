@@ -1,0 +1,205 @@
+
+/* ORDER SUCCESS PAGE */
+
+.order-page {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 25px;
+    text-align: center;
+}
+
+.success-icon {
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    margin: 0 auto 20px;
+    background: #218838;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+.order-page > h1 {
+    color: #218838;
+    margin-bottom: 12px;
+}
+
+.success-message {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.order-details {
+    background: #fffaf3;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.order-details h2 {
+    color: #7b1e14;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.order-details h3 {
+    color: #7b1e14;
+    margin: 25px 0 15px;
+}
+
+#customerDetails {
+    background: white;
+    padding: 18px;
+    border-radius: 8px;
+    line-height: 2;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 10px;
+    background: white;
+    border: 1px solid #ead7c1;
+    border-radius: 8px;
+}
+
+.order-total {
+    text-align: right;
+    color: #7b1e14;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px solid #ead7c1;
+}
+
+.back-menu {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 25px;
+    background: #7b1e14;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.back-menu:hover {
+    background: #a52a1a;
+}
+
+.thank-you {
+    margin-top: 35px;
+    color: #8b1e12;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .order-page {
+        padding: 15px;
+    }
+
+    .order-details {
+        padding: 18px;
+    }
+
+    .order-item {
+        flex-direction: column;
+    }
+}
+
+/* CUSTOMER RATING SECTION */
+
+#rating-section {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fffaf3;
+    border: 1px solid #e5c9a5;
+    border-radius: 12px;
+    text-align: center;
+}
+
+#rating-section h2 {
+    color: #7b1e14;
+    margin-bottom: 12px;
+}
+
+#rating-section p {
+    margin-bottom: 20px;
+}
+
+.restaurant-rating {
+    margin: 25px 0;
+}
+
+.restaurant-rating h3 {
+    color: #553027;
+    margin-bottom: 15px;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.stars button {
+    border: none;
+    background: none;
+    color: #ccc;
+    font-size: 38px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.stars button:hover {
+    transform: scale(1.2);
+}
+
+.stars button.active {
+    color: #e6a817;
+}
+
+#rating-section label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#restaurantReview {
+    width: 100%;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid #c9a98b;
+    border-radius: 7px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+    margin-bottom: 18px;
+}
+
+#submitRating {
+    background-color: #7b1e14;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#submitRating:hover {
+    background-color: #572016;
+}
+
+#ratingMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #287a38;
+}
