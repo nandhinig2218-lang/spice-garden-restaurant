@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu | Spice Garden Restaurant</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>🍽️ SPICE GARDEN RESTAURANT</h1>
+        <p>Delicious Food, Beautiful Moments</p>
+        <h2>OUR FOOD MENU</h2>
+        <p>Fresh Ingredients | Authentic Taste | Great Quality</p>
+    </header>
+
+    
+<nav class="main-nav">
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+        <a href="my-orders.html">My Orders</a>
+    </div>
+
+    <button type="button" id="cartToggle" class="header-cart">
+        🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+</nav>
+
+
+    <main>
+
+        <!-- MENU INTRO -->
+        <section id="menu-intro">
+            <h2>Discover Our Delicious Menu</h2>
+            <p>
+                From traditional Indian dishes to delicious desserts,
+                explore our wide variety of freshly prepared food.
+            </p>
+            <h3>Good Food. Great Taste. Happy Moments!</h3>
+        </section>
+
+        <!-- SEARCH AND FILTER -->
+        <section id="menu-controls">
+            <h2>Find Your Favourite Food</h2>
+
+            <input type="search" id="foodSearch"
+                placeholder="Search food items...">
+
+            <div class="category-buttons">
+                <button type="button" class="category-filter" data-category="all">All Food</button>
+                <button type="button" class="category-filter" data-category="starters">Starters</button>
+                <button type="button" class="category-filter" data-category="biriyani">Biriyani</button>
+                <button type="button" class="category-filter" data-category="main-course">Main Course</button>
+                <button type="button" class="category-filter" data-category="south-indian">South Indian</button>
+                <button type="button" class="category-filter" data-category="chinese">Chinese</button>
+                <button type="button" class="category-filter" data-category="desserts">Desserts</button>
+                <button type="button" class="category-filter" data-category="beverages">Beverages</button>
+            </div>
+        </section>
+
+        <!-- STARTERS -->
+        <section class="menu-category" id="starters" data-category="starters">
+            <h2>🥗 Starters</h2>
+            <p>Delicious bites to start your meal.</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1562967914-608f82629710?w=500" alt="Chicken 65">
+                    <h3>Chicken 65</h3>
+                    <p>Spicy and crispy fried chicken.</p>
+                    <p class="price">₹180</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500" alt="Chicken Tikka">
+                    <h3>Chicken Tikka</h3>
+                    <p>Grilled chicken with special spices.</p>
+                    <p class="price">₹220</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" alt="Samosa">
+                    <h3>Veg Samosa</h3>
+                    <p>Crispy pastry filled with spiced potatoes.</p>
+                    <p class="price">₹60</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=500" alt="Paneer Tikka">
+                    <h3>Paneer Tikka</h3>
+                    <p>Grilled paneer cubes with Indian spices.</p>
+                    <p class="price">₹160</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=500" alt="Veg Manchurian">
+                    <h3>Veg Manchurian</h3>
+                    <p>Crispy vegetable balls in spicy sauce.</p>
+                    <p class="price">₹140</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- BIRIYANI -->
+        <section class="menu-category" id="biriyani" data-category="biriyani">
+            <h2>🍗 Biriyani Specials</h2>
+            <p>Authentic biriyani made with aromatic spices.</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgV2p9KzdyZSBfaa-9QswpoddygNBXgsjzPChMGhbFWTTLw9Wnq8LHilWj&s=10w=500" alt="Chicken Biryani">
+                    <h3>Chicken Biriyani</h3>
+                    <p>Traditional chicken biriyani with rich flavours.</p>
+                    <p class="price">₹180</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=500" alt="Mutton Biryani">
+                    <h3>Mutton Biriyani</h3>
+                    <p>Delicious mutton cooked with basmati rice.</p>
+                    <p class="price">₹250</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1599043513900-ed6fe01d3833?w=500" alt="Egg Biryani">
+                    <h3>Egg Biriyani</h3>
+                    <p>Flavourful biriyani served with boiled eggs.</p>
+                    <p class="price">₹140</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500" alt="Veg Biryani">
+                    <h3>Veg Biriyani</h3>
+                    <p>Fresh vegetables cooked with aromatic rice.</p>
+                    <p class="price">₹130</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=500" alt="Hyderabadi Biryani">
+                    <h3>Hyderabadi Biriyani</h3>
+                    <p>Traditional dum biriyani with rich spices.</p>
+                    <p class="price">₹230</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- MAIN COURSE -->
+        <section class="menu-category" id="main-course" data-category="main-course">
+            <h2>🍛 Main Course</h2>
+            <p>Rich curries and delicious meals.</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500" alt="Paneer Butter Masala">
+                    <h3>Paneer Butter Masala</h3>
+                    <p>Creamy paneer curry with buttery gravy.</p>
+                    <p class="price">₹200</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1545247181-516773cae754?w=500" alt="Butter Chicken">
+                    <h3>Butter Chicken</h3>
+                    <p>Chicken cooked in creamy tomato gravy.</p>
+                    <p class="price">₹240</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500" alt="Dal Tadka">
+                    <h3>Dal Tadka</h3>
+                    <p>Lentils cooked with traditional spices.</p>
+                    <p class="price">₹130</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500" alt="Chicken Curry">
+                    <h3>Chicken Curry</h3>
+                    <p>Homestyle chicken curry with rich masala.</p>
+                    <p class="price">₹190</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Veg Meals">
+                    <h3>Special Veg Meals</h3>
+                    <p>Traditional meal with rice and side dishes.</p>
+                    <p class="price">₹150</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SOUTH INDIAN -->
+        <section class="menu-category" id="south-indian" data-category="south-indian">
+            <h2>🥞 South Indian Specials</h2>
+            <p>Traditional South Indian favourites.</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=500" alt="Masala Dosa">
+                    <h3>Masala Dosa</h3>
+                    <p>Crispy dosa with potato masala.</p>
+                    <p class="price">₹90</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500" alt="Idli">
+                    <h3>Idli</h3>
+                    <p>Soft steamed rice cakes with chutney.</p>
+                    <p class="price">₹50</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1630383249896-424e482df921?w=500" alt="Medu Vada">
+                    <h3>Medu Vada</h3>
+                    <p>Crispy lentil fritters served with sambar.</p>
+                    <p class="price">₹60</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500" alt="Pongal">
+                    <h3>Ven Pongal</h3>
+                    <p>Traditional rice and lentil breakfast.</p>
+                    <p class="price">₹70</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500" alt="Mini Meals">
+                    <h3>Mini Meals</h3>
+                    <p>South Indian rice meal with tasty sides.</p>
+                    <p class="price">₹130</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CHINESE -->
+        <section class="menu-category" id="chinese" data-category="chinese">
+            <h2>🥡 Chinese Specials</h2>
+            <p>Delicious Indo-Chinese favourites.</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500" alt="Veg Fried Rice">
+                    <h3>Veg Fried Rice</h3>
+                    <p>Fried rice with fresh vegetables.</p>
+                    <p class="price">₹130</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500" alt="Chicken Fried Rice">
+                    <h3>Chicken Fried Rice</h3>
+                    <p>Fried rice with juicy chicken pieces.</p>
+                    <p class="price">₹170</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500" alt="Noodles">
+                    <h3>Veg Hakka Noodles</h3>
+                    <p>Noodles tossed with vegetables and sauces.</p>
+                    <p class="price">₹140</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=500" alt="Chicken Noodles">
+                    <h3>Chicken Noodles</h3>
+                    <p>Spicy noodles with chicken and vegetables.</p>
+                    <p class="price">₹180</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1563245372-f21724e3856d?w=500" alt="Momos">
+                    <h3>Veg Momos</h3>
+                    <p>Steamed dumplings with spicy dip.</p>
+                    <p class="price">₹120</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- DESSERTS -->
+        <section class="menu-category" id="desserts" data-category="desserts">
+            <h2>🍨 Desserts</h2>
+            <p>Sweet treats to make your day special.</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://img.magnific.com/free-psd/decadent-brownie-sundae-with-vanilla-ice-cream-caramel-drizzle_84443-72805.jpg?semt=ais_hybrid&w=740&q=80w=500" alt="Ice Cream">
+                    <h3>Ice Cream</h3>
+                    <p>Delicious vanilla and chocolate flavours.</p>
+                    <p class="price">₹80</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500" alt="Chocolate Brownie">
+                    <h3>Chocolate Brownie</h3>
+                    <p>Rich chocolate brownie with soft texture.</p>
+                    <p class="price">₹120</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRamli1-jJ5Tea44dlyIMugXhFFi-DJ2aBWFvixMcbNJKh1naPmBe8kHKt5&s=10w=500" alt="Gulab Jamun">
+                    <h3>Gulab Jamun</h3>
+                    <p>Soft sweet dumplings in sugar syrup.</p>
+                    <p class="price">₹60</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" alt="Fruit Salad">
+                    <h3>Fresh Fruit Salad</h3>
+                    <p>Fresh seasonal fruits with a sweet touch.</p>
+                    <p class="price">₹100</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=500" alt="Chocolate Cake">
+                    <h3>Chocolate Cake</h3>
+                    <p>Soft and rich chocolate cake.</p>
+                    <p class="price">₹110</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- BEVERAGES -->
+        <section class="menu-category" id="beverages" data-category="beverages">
+            <h2>🥤 Refreshing Beverages</h2>
+            <p>Fresh juices and refreshing drinks.</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuC_INkfEVQPu2KyAsPgEvIZr3GlPBf_Ob7EJteaIeqQ&s=10w=500" alt="Fresh Lime Juice">
+                    <h3>Fresh Lime Juice</h3>
+                    <p>Refreshing fresh lime drink.</p>
+                    <p class="price">₹50</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=500" alt="Orange Juice">
+                    <h3>Fresh Orange Juice</h3>
+                    <p>Freshly squeezed orange juice.</p>
+                    <p class="price">₹70</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" alt="Cold Coffee">
+                    <h3>Cold Coffee</h3>
+                    <p>Chilled coffee blended with milk.</p>
+                    <p class="price">₹90</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=500" alt="Iced Tea">
+                    <h3>Iced Tea</h3>
+                    <p>Cool and refreshing iced tea.</p>
+                    <p class="price">₹80</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+                <article class="food-card">
+                    <img src="https://media.istockphoto.com/id/1126893721/photo/low-key-chocolate-smoothies-on-a-table-in-a-rustic-kitchen.jpg?s=612x612&w=0&k=20&c=ubUfrroh2JWOvdqt3lFhfmXK0OZKzCDbGNj5JVcFRVg=" alt="Milkshake">
+                    <h3>Chocolate Milkshake</h3>
+                    <p>Thick and creamy chocolate milkshake.</p>
+                    <p class="price">₹110</p>
+                    <button type="button" class="add-to-cart">Add to Cart 🛒</button>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- CHEF SPECIAL -->
+        <section id="chef-special">
+            <h2>👨‍🍳 Chef's Special</h2>
+            <p>Try our specially selected restaurant favourites!</p>
+
+            <div class="chef-banner">
+                <h3>Spice Garden Special Combo</h3>
+                <p>Enjoy a delicious combination of our popular dishes.</p>
+                <a href="#biriyani">Explore Biriyani Specials</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>SPICE GARDEN RESTAURANT</h2>
+        <p>Fresh Food | Great Taste | Best Service</p>
+
+        <p>
+            <a href="index.html">Home</a> |
+            <a href="about.html">About</a> |
+            <a href="contact.html">Contact</a>
+        </p>
+
+        <p>© 2026 Spice Garden Restaurant. All Rights Reserved.</p>
+    </footer>
+<script src="menu.js"></script>
+</body>
+</html>

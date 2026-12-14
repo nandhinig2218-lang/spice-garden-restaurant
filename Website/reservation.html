@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation - Spice Garden Restaurant</title>
+    <link rel="stylesheet" href="reservation.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>SPICE GARDEN RESTAURANT</h1>
+            <p>Delicious Food, Beautiful Moments</p>
+            <h2>BOOK YOUR TABLE</h2>
+            <p>Make Your Dining Experience Special</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+        <a href="order-success.html">My Orders</a>
+    </nav>
+
+    <main>
+
+        <section class="reservation-intro">
+            <h2>Reserve Your Table</h2>
+            <p>
+                Planning a family dinner, birthday celebration or a
+                special evening? Reserve your table at Spice Garden
+                and enjoy delicious food with wonderful hospitality.
+            </p>
+        </section>
+
+        <section class="reservation-benefits">
+            <h2>Why Reserve With Us?</h2>
+
+            <div class="benefits-container">
+                <article>
+                    <h3>Comfortable Seating</h3>
+                    <p>Enjoy a relaxing dining experience with comfortable seating arrangements.</p>
+                </article>
+
+                <article>
+                    <h3>Family Dining</h3>
+                    <p>Spend quality time with your family in our welcoming atmosphere.</p>
+                </article>
+
+                <article>
+                    <h3>Special Celebrations</h3>
+                    <p>Celebrate birthdays, anniversaries and memorable occasions with us.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="reservation-form-section">
+            <div class="form-heading">
+                <h2>Reservation Form</h2>
+                <p>Fill in your details to request a table reservation.</p>
+            </div>
+
+            <form id="reservationForm">
+
+                <fieldset>
+                    <legend>Customer Details</legend>
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name"
+                           placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="Enter your email address" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           placeholder="Enter your phone number"
+                           pattern="[0-9]{10}" maxlength="10" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Booking Details</legend>
+
+                    <label for="date">Reservation Date</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="time">Reservation Time</label>
+                    <input type="time" id="time" name="time" required>
+
+                    <label for="guests">Number of Guests</label>
+                    <input type="number" id="guests" name="guests"
+                           min="1" max="20" placeholder="Number of guests" required>
+
+                    <label for="seating">Seating Preference</label>
+                    <select id="seating" name="seating" required>
+                        <option value="">Select Seating</option>
+                        <option value="indoor">Indoor Seating</option>
+                        <option value="outdoor">Outdoor Seating</option>
+                        <option value="family">Family Section</option>
+                        <option value="window">Window Side</option>
+                    </select>
+
+                    <label>Special Occasion</label>
+
+                    <div class="occasion-options">
+                        <label>
+                            <input type="radio" name="occasion" value="birthday">
+                            Birthday
+                        </label>
+
+                        <label>
+                            <input type="radio" name="occasion" value="anniversary">
+                            Anniversary
+                        </label>
+
+                        <label>
+                            <input type="radio" name="occasion" value="business">
+                            Business Meeting
+                        </label>
+
+                        <label>
+                            <input type="radio" name="occasion" value="normal">
+                            Normal Dining
+                        </label>
+                    </div>
+
+                    <label for="message">Special Requests</label>
+                    <textarea id="message" name="message" rows="5"
+                              placeholder="Any food preferences or special requests?"></textarea>
+                </fieldset>
+
+                <div class="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the reservation terms and conditions.</label>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit">Book My Table</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+
+            </form>
+        </section>
+
+        <section class="reservation-info">
+            <h2>Reservation Information</h2>
+
+            <div class="info-container">
+                <article>
+                    <h3>Opening Hours</h3>
+                    <p>Monday - Sunday</p>
+                    <p>10:00 AM - 10:00 PM</p>
+                </article>
+
+                <article>
+                    <h3>Advance Booking</h3>
+                    <p>We recommend booking in advance, especially during weekends and holidays.</p>
+                </article>
+
+                <article>
+                    <h3>Need Help?</h3>
+                    <p>For reservation enquiries, please visit our contact page.</p>
+                    <a href="contact.html">Contact Us</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="reservation-note">
+            <h2>Make Every Moment Special!</h2>
+            <p>
+                Great food, warm hospitality and beautiful memories
+                are waiting for you at Spice Garden Restaurant.
+            </p>
+            <a href="menu.html">Explore Our Menu</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>SPICE GARDEN RESTAURANT</h3>
+        <p>Fresh Food | Great Taste | Best Service</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p>&copy; 2026 Spice Garden Restaurant. All Rights Reserved.</p>
+    </footer>
+<script src="reservation.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Order Confirmed - Spice Garden</title>
+
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="order-success.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🍽️ SPICE GARDEN RESTAURANT</h1>
+        <p>Delicious Food, Beautiful Moments</p>
+    </header>
+
+    <nav class="main-nav">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="reservation.html">Reservation</a>
+            <a href="contact.html">Contact</a>
+            <a href="my-orders.html">My Orders</a>
+        </div>
+    </nav>
+
+    <main class="order-page">
+
+        <div class="success-icon">✓</div>
+
+        <h1>Order Confirmed!</h1>
+
+        <p class="success-message">
+            Thank you for choosing Spice Garden Restaurant!
+            Your order has been placed successfully.
+        </p>
+
+        <section class="order-details">
+
+            <h2>📋 Your Order Details</h2>
+
+            <div id="customerDetails"></div>
+
+            <h3>Ordered Food Items</h3>
+
+            <div id="orderedItems"></div>
+
+            <div class="order-total">
+                Grand Total: ₹<span id="orderTotal">0</span>
+            </div>
+
+        </section>
+
+        <a href="menu.html" class="back-menu">
+            Order More Food
+        </a>
+
+        <p class="thank-you">Made with ❤️ by Spice Garden restaurant</p>
+        <!-- CUSTOMER RATING SECTION -->
+
+<section id="rating-section">
+    <h2>⭐ Rate Your Experience</h2>
+    <p>How was your experience with Spice Garden?</p>
+
+    <div class="restaurant-rating">
+        <h3>Overall Restaurant Rating</h3>
+
+        <div class="stars" id="restaurantStars">
+            <button type="button" data-rating="1">★</button>
+            <button type="button" data-rating="2">★</button>
+            <button type="button" data-rating="3">★</button>
+            <button type="button" data-rating="4">★</button>
+            <button type="button" data-rating="5">★</button>
+        </div>
+    </div>
+
+    <label for="restaurantReview">Your Feedback</label>
+    <textarea id="restaurantReview"
+        placeholder="Write your feedback here..."></textarea>
+
+    <button type="button" id="submitRating">
+        Submit Rating
+    </button>
+
+    <p id="ratingMessage"></p>
+</section>
+<!-- INDIVIDUAL FOOD RATINGS -->
+
+<div class="food-rating-section">
+    <h3>🍽️ Rate Your Food</h3>
+    <p>Give a separate rating for each food item.</p>
+
+    <div id="foodRatings">
+        <!-- Food ratings will appear here -->
+    </div>
+</div>
+    </main>
+
+    <script src="order-success.js"></script>
+
+</body>
+</html>

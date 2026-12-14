@@ -1,0 +1,578 @@
+
+/* ===============================
+   SPICE GARDEN - HOME PAGE CSS
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    color: #33221b;
+    line-height: 1.7;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #4d0803, #8b1e12);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    letter-spacing: 4px;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #32130d;
+    padding: 16px 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 8px 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd699;
+    transform: translateY(-3px);
+}
+
+/* COMMON SECTIONS */
+
+main {
+    width: 92%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+section {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+section h2 {
+    color: #741b12;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+section > p {
+    margin-bottom: 25px;
+    color: #725b50;
+}
+
+/* BUTTONS */
+
+section a {
+    display: inline-block;
+    background-color: #791d14;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    margin: 10px 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+section a:hover {
+    background-color: #bd6a32;
+    transform: translateY(-3px);
+}
+
+/* HERO SECTION */
+
+#hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    text-align: left;
+    min-height: 430px;
+    background-color: #f3dfc9;
+    border-radius: 0 0 25px 25px;
+    padding: 50px;
+}
+
+#hero div {
+    flex: 1;
+}
+
+#hero div > p:first-child {
+    color: #a44b20;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+#hero h2 {
+    font-size: 48px;
+    color: #59140d;
+    margin: 15px 0;
+}
+
+#hero div > p {
+    font-size: 17px;
+}
+
+#hero img {
+    width: 48%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* CATEGORY SECTION */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.category-container article {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.category-container article:hover {
+    transform: translateY(-8px);
+}
+
+.category-container img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.category-container h3 {
+    color: #791d14;
+    margin-top: 10px;
+}
+
+/* POPULAR FOOD */
+
+#popular-dishes {
+    background-color: #f8ebdf;
+    border-radius: 20px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.food-card {
+    background-color: white;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.food-card h3 {
+    color: #791d14;
+    margin: 12px 0;
+}
+
+.food-card p {
+    margin: 8px 0;
+}
+
+.food-card strong {
+    color: #a64b18;
+    font-size: 22px;
+}
+
+/* SPECIAL OFFERS */
+
+#offers {
+    background-color: #fff8f0;
+}
+
+.offer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.offer-container article {
+    padding: 35px 20px;
+    background: linear-gradient(135deg, #791d14, #a84b25);
+    color: white;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+.offer-container h3,
+.offer-container h2 {
+    color: #ffe1b5;
+    margin-bottom: 12px;
+}
+
+.offer-container p {
+    color: white;
+}
+
+.offer-container a {
+    background-color: #ffe1b5;
+    color: #5b160d;
+}
+
+/* WHY CHOOSE US */
+
+#why-choose-us {
+    background-color: #f3dfc9;
+    border-radius: 20px;
+}
+
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.features-container article {
+    background-color: white;
+    padding: 25px 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.features-container h3 {
+    color: #791d14;
+    margin-bottom: 10px;
+}
+
+/* CUSTOMER REVIEWS */
+
+.review-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.review-container article {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.review-container h3 {
+    color: #d49a24;
+}
+
+.review-container h4 {
+    color: #791d14;
+    margin-top: 12px;
+}
+
+/* RESERVATION BANNER */
+
+#reservation-banner {
+    background: linear-gradient(135deg, #55120b, #9d3420);
+    color: white;
+    border-radius: 20px;
+}
+
+#reservation-banner h2 {
+    color: #ffe0b2;
+    font-size: 35px;
+}
+
+#reservation-banner p {
+    color: white;
+}
+
+#reservation-banner a {
+    background-color: #ffe0b2;
+    color: #55120b;
+}
+
+/* OPENING HOURS */
+
+#opening-hours {
+    background-color: #f4d3b5;
+    border-radius: 20px;
+    margin: 30px 0;
+}
+
+#opening-hours h3 {
+    color: #791d14;
+    font-size: 25px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #32130d;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    color: #ffd699;
+    font-family: Georgia, serif;
+    letter-spacing: 3px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+}
+
+footer a:hover {
+    color: #ffd699;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .category-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        padding: 7px 9px;
+        font-size: 14px;
+    }
+
+    #hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    #hero h2 {
+        font-size: 34px;
+    }
+
+    #hero img {
+        width: 100%;
+        height: 250px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .offer-container,
+    .review-container {
+        grid-template-columns: 1fr;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 40px 12px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 400px) {
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* OFFER BUTTON */
+.offer-btn {
+    background-color: #fff0cf;
+    color: #741b12;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.offer-btn:hover {
+    background-color: #d4a017;
+    transform: translateY(-3px);
+}
+
+/* OFFER POPUP */
+.offer-popup[hidden] {
+    display: none !important;
+}
+
+.offer-popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+/* POPUP CONTENT */
+.offer-popup-content {
+    background: #fff8ed;
+    width: 100%;
+    max-width: 480px;
+    padding: 35px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+    animation: offerAppear 0.3s ease;
+}
+
+@keyframes offerAppear {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.offer-popup-content h2 {
+    color: #741b12;
+    margin-bottom: 15px;
+}
+
+.offer-popup-content h1 {
+    color: #c28a12;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.offer-popup-content p {
+    color: #444;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+.offer-terms {
+    background: #f5e4cf;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+.offer-terms h3 {
+    color: #741b12;
+}
+
+.close-offer {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    border: none;
+    background: none;
+    font-size: 32px;
+    color: #741b12;
+    cursor: pointer;
+}
+
+#claimOffer {
+    background: #741b12;
+    color: white;
+    border: none;
+    padding: 13px 30px;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#claimOffer:hover {
+    background: #a33a20;
+}
+
+@media (max-width: 500px) {
+    .offer-popup-content {
+        padding: 28px 18px;
+    }
+
+    .offer-popup-content h1 {
+        font-size: 30px;
+    }
+}
